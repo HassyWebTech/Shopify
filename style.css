@@ -1,0 +1,113 @@
+body{
+    background-color: #a4e7db;
+}
+.first{
+    text-align: center;
+    color: whitesmoke;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width: 100%;
+    height: 45vh;
+    padding: 20px; 
+ 
+}
+
+.imm{
+    width: 200px;
+    padding-left: 600px;
+}
+.Main{
+    font-size: 33px;
+    color: black;
+    
+
+}
+.Super{
+    color: gray;
+    font-size: 20px;
+}
+.Sub{
+    color: gray;
+    font-size: 15px;
+}
+
+/* .bbt{
+    width: 170px;
+} */
+
+button{
+    background-color: black;
+    border: transparent;
+    padding: 7px;
+    color: whitesmoke;
+    border-radius: 50px;
+    padding: 10px;
+} 
+
+input{
+    padding: 10px;
+    border-radius: 20px;
+    width: 200px;
+}
+
+.second{
+    margin-bottom: 300px;
+    background-color: whitesmoke;
+    height: 400px;
+    width: 90%;
+    border-radius: 30px;
+    margin-left: 100px;
+    padding: 10px;
+}
+.container{
+    width: 33%;
+    padding-left: 50px;
+    margin-top: -20px;
+}
+.MM{
+    text-align: center;
+    font-size: 50px;
+    padding-top: -5px;
+}
+
+.para1{
+    margin-bottom: -15px;
+    font-size: 30px;    
+}
+
+.pp{
+    margin-left: 500px;
+    width: 33%;
+    margin-top: -260px;
+}
+.uu{
+    color: gray;
+}
+.para2{
+    margin-bottom: -15px;
+    font-size: 30px;
+
+}
+
+.ppp{
+    margin-left: 900px;
+    margin-top: -260px;
+    width: 33%;
+}
+
+.para3{
+    margin-bottom: -15px;
+    font-size: 30px;
+}
+a{
+    color: black;
+    font-size: 20px;
+}
+.Toe{
+    text-align: center;
+    background-color: whitesmoke;
+    width: 100%;
+    height: 50px;
+}
+footer{
+    padding: 15px;
+}
